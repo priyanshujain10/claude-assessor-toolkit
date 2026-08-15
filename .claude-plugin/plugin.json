@@ -1,0 +1,19 @@
+{
+  "name": "claude-code-customization-assessor",
+  "description": "Assess a team's Claude Code customization files (CLAUDE.md, subagents, skills, slash commands, hooks, MCP servers, settings.json permissions) for architecture quality, correctness, portability, cost efficiency, and alignment with current Claude Code capabilities. Produces a professional review.md.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Priyanshu Jain"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "customization",
+    "assessment",
+    "review",
+    "agents",
+    "skills",
+    "governance",
+    "architecture"
+  ]
+}
