@@ -37,14 +37,14 @@ Skill assets:
 From within Claude Code:
 
 ```
-/plugin marketplace add priyanshujain10/assessor-toolkit
+/plugin marketplace add priyanshujain10/claude-assessor-toolkit
 /plugin install claude-code-customization-assessor@claude-code-assessor-marketplace
 ```
 
-Or point at this subfolder directly if adding from a local clone:
+Or point at a local clone directly:
 
 ```
-/plugin marketplace add ./claude-code-plugin
+/plugin marketplace add .
 /plugin install claude-code-customization-assessor@claude-code-assessor-marketplace
 ```
 
@@ -119,4 +119,4 @@ spending tokens on them.
 
 ## License
 
-MIT — see the repo root [LICENSE](../LICENSE).
+MIT — see [LICENSE](LICENSE).
